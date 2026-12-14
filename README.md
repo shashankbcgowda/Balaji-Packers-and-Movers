@@ -20,7 +20,7 @@ Production responses set a Content Security Policy, frame and MIME protections, 
 
 1. Set `NEXT_PUBLIC_SITE_URL` to the final HTTPS website origin in the deployment environment. This is used to create `sitemap.xml` and the sitemap reference in `robots.txt`.
 2. Replace the illustrative Unsplash images with approved business photographs when available. They are marked in the gallery as sample imagery.
-3. WhatsApp click-to-chat currently opens the first listed contact, 8197702225. Confirm that number is WhatsApp-enabled before launch; both contact numbers are available as click-to-call links.
+3. WhatsApp click-to-chat currently opens the first listed contact, *******. Confirm that number is WhatsApp-enabled before launch; both contact numbers are available as click-to-call links.
 4. Review the phone, service coverage and structured business details before publishing.
 
 The enquiry form validates in the browser and opens a prefilled WhatsApp message; it does not store or transmit form data to a website backend.
